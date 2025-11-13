@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 4</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <!-- --------------------Rock Paper Scissors Game-------------------- -->
+
+    <p class="head-text">Rock Paper Scissors Game</p>
+    <div class="js-score">
+      <p class="js-score-p"></p>
+    </div>
+    <button onclick="playerChoice('Rock')"><img src="rock-emoji.png" alt="rock-emoji  "></button>
+    <button onclick="playerChoice('Paper')"><img src="paper-emoji.png" alt="paper-emoji"></button>
+    <button onclick="playerChoice('Scissors')"><img src="scissors-emoji.png" alt="scissors-emoji"></button>
+    <div class="js-result">
+      <p class="js-move-p"></p>
+      <p class="js-result-p"></p>
+    </div>
+    <button onclick="resetScore()">Reset</button>
+
+    <!-- --------------------Rock Paper Scissors Game-------------------- -->
+
+    <script src="script.js">
+    </script>
+  </body>
+</html>
