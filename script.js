@@ -25,6 +25,24 @@ function pickComputerMove() {
   }
   return ComputerChoice;
 }
+let intervalId;
+checkConsole = false;
+buttonAuto = document.querySelector('.autoPlay');
+function autoPlay(){
+if(!checkConsole){
+ intervalId = setInterval(function(){
+    const playerInput = pickComputerMove();
+    playerChoice(playerInput);}, 1500);
+  checkConsole = true;
+  buttonAuto.innerHTML = "Stop Play";
+
+}
+else{
+  clearInterval(intervalId);
+  checkConsole = false;
+  buttonAuto.innerHTML = "Auto Play";
+}
+}
 
 function playerChoice(playerInput) {
   const ComputerChoice = pickComputerMove();
